@@ -106,7 +106,7 @@ export default function Navlinks(props) {
                   <div
                     className={`invisible absolute top-full z-50 translate-y-1 pt-2 opacity-0 transition duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 ${align}`}
                   >
-                    <div className="max-h-[70vh] min-w-56 overflow-auto rounded-xl bg-white p-1.5 text-blue-900 shadow-xl ring-1 ring-slate-900/10">
+                    <div className="max-h-[70vh] min-w-56 overflow-auto rounded-sm bg-white p-1.5 text-blue-900 shadow-xl ring-1 ring-slate-900/10">
                       <div className="flex flex-col">
                         {link.sublinks.map((mid, midIndex) => (
                           <div
@@ -127,7 +127,7 @@ export default function Navlinks(props) {
                                     <li key={sub.name ?? subIndex}>
                                       <Link
                                         href={sub.link}
-                                        className={`block whitespace-nowrap rounded-md px-3 py-1.5 text-sm transition-colors hover:bg-blue-50 hover:text-blue-900 focus-visible:bg-blue-50 focus-visible:outline-none ${
+                                        className={`block whitespace-nowrap rounded-sm px-3 py-1.5 text-sm transition-colors hover:bg-blue-50 hover:text-blue-900 focus-visible:bg-blue-50 focus-visible:outline-none ${
                                           isMatch(sub.link, pathname)
                                             ? "bg-blue-50 font-semibold text-blue-900"
                                             : "font-medium text-slate-700"
@@ -142,7 +142,7 @@ export default function Navlinks(props) {
                             ) : (
                               <Link
                                 href={mid.link}
-                                className={`block whitespace-nowrap rounded-md px-3 py-1.5 text-sm transition-colors hover:bg-blue-50 focus-visible:bg-blue-50 focus-visible:outline-none ${
+                                className={`block whitespace-nowrap rounded-sm px-3 py-1.5 text-sm transition-colors hover:bg-blue-50 focus-visible:bg-blue-50 focus-visible:outline-none ${
                                   isMatch(mid.link, pathname)
                                     ? "bg-blue-50 font-semibold text-blue-900"
                                     : "font-medium text-slate-700"
@@ -165,7 +165,7 @@ export default function Navlinks(props) {
                 >
                   {link.name}
                   <span
-                    className={`absolute inset-x-4 bottom-1.5 h-0.5 origin-left rounded-full bg-amber-400 transition-transform duration-300 group-hover:scale-x-100 ${
+                    className={`absolute inset-x-4 bottom-1.5 h-0.5 origin-left rounded-sm bg-amber-400 transition-transform duration-300 group-hover:scale-x-100 ${
                       active ? "scale-x-100" : "scale-x-0"
                     }`}
                   />
@@ -180,7 +180,7 @@ export default function Navlinks(props) {
                   <Link
                     href={link.link}
                     onClick={closeAll}
-                    className="block rounded-lg bg-blue-900 px-4 py-3 text-center font-medium text-white active:bg-blue-800"
+                    className="block rounded-sm bg-blue-900 px-4 py-3 text-center font-medium text-white active:bg-blue-800"
                   >
                     {link.name}
                   </Link>
