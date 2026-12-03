@@ -261,8 +261,23 @@ export const links = [
           },
         ],
       },
+      {
+        name: "Layanan Unggulan",
+        submenu: true,
+        sublinks: [
+          { name: "Semua Layanan Unggulan", link: "/fasilitas-layanan/layanan-unggulan" },
+          { name: "HD Terpadu", link: "/fasilitas-layanan/layanan-unggulan/hd-terpadu" },
+          { name: "Medical Check Up", link: "/fasilitas-layanan/layanan-unggulan/medical-checkup" },
+          { name: "Onkologi Terpadu", link: "/fasilitas-layanan/layanan-unggulan/onkologi-terpadu" },
+          { name: "Urologi", link: "/fasilitas-layanan/layanan-unggulan/urologi" },
+          { name: "Jantung", link: "/fasilitas-layanan/layanan-unggulan/jantung-terpadu" },
+          { name: "Obgyn Anak", link: "/fasilitas-layanan/layanan-unggulan/obgyn-anak" },
+          { name: "Gigi", link: "/fasilitas-layanan/layanan-unggulan/gigi" },
+          { name: "Tindakan Non Invasif", link: "/fasilitas-layanan/layanan-unggulan/tindakan-non-invasif" },
+        ],
+      },
       // {
-      //   name: "Layanan Unggulan",
+      //   name: "Layanan Unggulan (lama)",
       //   submenu: true,
       //   sublinks: [
       //     {
