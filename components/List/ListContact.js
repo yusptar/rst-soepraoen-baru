@@ -81,6 +81,33 @@ export const listContact = [
   // },
   {
     id: 3,
+    title: "WA MCU",
+    content: "Pendaftaran dan informasi Medical Check Up",
+    icon: (
+      <FaWhatsapp
+        className="text-white flex justify-center items-center"
+        size={25}
+      />
+    ),
+    link: "https://wa.me/628113277265",
+    color: "bg-gradient-to-br from-violet-500 to-indigo-600",
+  },
+  {
+    id: 4,
+    title: "WA BROMPIT",
+    content:
+      "Pelayanan Ambulans Brompit (Pelayanan publik secara online dengan mudah dan cepat)",
+    icon: (
+      <FaWhatsapp
+        className="text-white flex justify-center items-center"
+        size={25}
+      />
+    ),
+    link: "https://wa.me/628113277300",
+    color: "bg-gradient-to-br from-red-500 to-red-300",
+  },
+  {
+    id: 5,
     title: "Pengaduan",
     content: "0811-3494-390",
     icon: (
@@ -98,7 +125,7 @@ export const listContact = [
     color: "bg-gradient-to-br from-yellow-500 to-yellow-200",
   },
   {
-    id: 4,
+    id: 6,
     title: "Email",
     content: "rumkit.soepraoen@gmail.com",
     color: "bg-gradient-to-br from-blue-400 via-red-400 via-yellow-400 to-green-400",
@@ -115,7 +142,7 @@ export const listContact = [
     link: "mailto:rumkit.soepraoen@gmail.com",
   },
   {
-    id: 5,
+    id: 7,
     title: "Instagram",
     content: "@rssoepraoen",
     color: "bg-gradient-to-br from-yellow-400 via-pink-500 to-purple-600", 
@@ -145,7 +172,7 @@ export const listContact = [
     link: "https://www.instagram.com/rssoepraoen/",
   },
   {
-    id: 6,
+    id: 8,
     title: "Youtube",
     content: "Rumah Sakit Tk.II dr. Soepraoen",
     viewBox: "0 0 48 48", 
@@ -163,5 +190,6 @@ export const listContact = [
     link: "https://www.youtube.com/@rssoepraoen",
     color: "bg-red-500",
   },
+  
   
 ];
